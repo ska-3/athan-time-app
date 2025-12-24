@@ -1,0 +1,59 @@
+name: athan_time_app
+description: Application des horaires de prière musulmans avec boussole Qibla et calendrier islamique
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies: ///des morceaux de code déjà écrits par d'autres développeurs que vous pouvez utiliser dans votre projet au lieu de tout coder vous-même.
+  flutter:
+    sdk: flutter
+
+  # State Management
+  provider: ^6.1.1    ///Au lieu d'écrire 2000 lignes de code pour partager des données entre écrans, vous utilisez cette bibliothèque qui le fait déjà parfaitement.
+
+  # Local Storage
+  shared_preferences: ^2.2.2
+  sqflite: ^2.3.0
+  path: ^1.8.3
+
+  # Network
+  http: ^1.1.2
+
+  # Location
+  geolocator: ^10.1.0
+  geocoding: ^2.1.1
+
+  # Notifications - ❌ DÉSACTIVÉ (causait des problèmes)
+  # flutter_local_notifications: ^15.1.0+1
+  # timezone: ^0.9.2
+
+  # UI Components
+  table_calendar: ^3.0.9
+
+  # Sensors
+  flutter_compass: ^0.8.0
+
+  # Date & Time
+  intl: ^0.18.1
+
+  # Icons
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  adaptive_icon_background: "#1E88E5"
+  adaptive_icon_foreground: "assets/icon/app_icon_foreground.png"
+
+flutter:
+  uses-material-design: true
